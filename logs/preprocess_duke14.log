@@ -1,0 +1,42 @@
+OCTCube preprocessing pipeline
+Dry run : False
+
+============================================================
+Dataset        : duke14
+Expected shape : (33, 128, 128)
+Output dir     : /homes/iws/pve2/cse428/data/processed/duke14
+  [  19/45] duke14_DME4                               (97, 496, 512)     -> (33, 128, 128)  label=DME
+  [  20/45] duke14_DME5                               (97, 496, 512)     -> (33, 128, 128)  label=DME
+  [  21/45] duke14_DME6                               (97, 496, 512)     -> (33, 128, 128)  label=DME
+  [  22/45] duke14_DME7                               (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  23/45] duke14_DME8                               (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  24/45] duke14_DME9                               (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  25/45] duke14_DME10                              (31, 496, 512)     -> (33, 128, 128)  label=DME
+  [  26/45] duke14_DME11                              (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  27/45] duke14_DME12                              (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  28/45] duke14_DME13                              (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  29/45] duke14_DME14                              (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  30/45] duke14_DME15                              (61, 496, 512)     -> (33, 128, 128)  label=DME
+  [  31/45] duke14_NORMAL1                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  32/45] duke14_NORMAL2                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  33/45] duke14_NORMAL3                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  34/45] duke14_NORMAL4                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  35/45] duke14_NORMAL5                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  36/45] duke14_NORMAL6                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  37/45] duke14_NORMAL7                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  38/45] duke14_NORMAL8                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  39/45] duke14_NORMAL9                            (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  40/45] duke14_NORMAL10                           (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  41/45] duke14_NORMAL11                           (49, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  42/45] duke14_NORMAL12                           (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  43/45] duke14_NORMAL13                           (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  44/45] duke14_NORMAL14                           (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+  [  45/45] duke14_NORMAL15                           (97, 496, 512)     -> (33, 128, 128)  label=NORMAL
+
+  Total          : 45
+  Skipped        : 18
+  Class counts   : {'AMD': 15, 'DME': 15, 'NORMAL': 15}
+  Shape check    : ALL 27 processed volumes match (33, 128, 128) [OK]
+
+Done.
+DONE

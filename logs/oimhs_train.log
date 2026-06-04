@@ -1,0 +1,282 @@
+Device: cuda
+Dataset : oimhs  |  124 volumes  |  118 unique patients
+Classes : 3  |  distribution: {2: 74, 1: 34, 0: 16}
+
+10-fold label-restricted split (train=1 fold, eval=9 folds):
+  Fold 0: train=  15 vols | eval= 109 vols
+  Fold 1: train=  13 vols | eval= 111 vols
+  Fold 2: train=  12 vols | eval= 112 vols
+  Fold 3: train=  12 vols | eval= 112 vols
+  Fold 4: train=  12 vols | eval= 112 vols
+  Fold 5: train=  12 vols | eval= 112 vols
+  Fold 6: train=  13 vols | eval= 111 vols
+  Fold 7: train=  12 vols | eval= 112 vols
+  Fold 8: train=  11 vols | eval= 113 vols
+  Fold 9: train=  12 vols | eval= 112 vols
+
+=================================================================
+FOLD 0  |  train=15 volumes  |  eval=109 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  LLRD parameter groups (unique lr values):
+    initial_lr=5.000e-03  wd=0.00  params=4,099
+    initial_lr=3.250e-03  wd=0.00  params=13,312
+    initial_lr=2.113e-03  wd=0.00  params=13,312
+    initial_lr=1.373e-03  wd=0.00  params=13,312
+    initial_lr=8.925e-04  wd=0.00  params=13,312
+    initial_lr=5.801e-04  wd=0.00  params=13,312
+    initial_lr=3.771e-04  wd=0.00  params=13,312
+    initial_lr=2.451e-04  wd=0.00  params=13,312
+    initial_lr=1.593e-04  wd=0.00  params=13,312
+    initial_lr=1.036e-04  wd=0.00  params=13,312
+    initial_lr=6.731e-05  wd=0.00  params=13,312
+    initial_lr=4.375e-05  wd=0.00  params=13,312
+    initial_lr=2.844e-05  wd=0.00  params=13,312
+    initial_lr=1.849e-05  wd=0.00  params=13,312
+    initial_lr=1.202e-05  wd=0.00  params=13,312
+    initial_lr=7.810e-06  wd=0.00  params=13,312
+    initial_lr=5.077e-06  wd=0.00  params=13,312
+    initial_lr=3.300e-06  wd=0.00  params=13,312
+    initial_lr=2.145e-06  wd=0.00  params=13,312
+    initial_lr=1.394e-06  wd=0.00  params=13,312
+    initial_lr=9.062e-07  wd=0.00  params=13,312
+    initial_lr=5.890e-07  wd=0.00  params=13,312
+    initial_lr=3.829e-07  wd=0.00  params=13,312
+    initial_lr=2.489e-07  wd=0.00  params=13,312
+    initial_lr=1.618e-07  wd=0.00  params=13,312
+    initial_lr=1.051e-07  wd=0.05  params=1,053,696
+  Fold 0 | Ep  10/100 | lr=5.00e-03 | train_loss=2.3615 | eval_auc=0.5497 | eval_acc=0.2844 | eval_f1=0.1476
+  Fold 0 | Ep  20/100 | lr=4.85e-03 | train_loss=1.4818 | eval_auc=0.5304 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  30/100 | lr=4.42e-03 | train_loss=1.6297 | eval_auc=0.5757 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  40/100 | lr=3.75e-03 | train_loss=1.5071 | eval_auc=0.5178 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  50/100 | lr=2.93e-03 | train_loss=1.5280 | eval_auc=0.4780 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  60/100 | lr=2.07e-03 | train_loss=1.3862 | eval_auc=0.4964 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  70/100 | lr=1.25e-03 | train_loss=1.3974 | eval_auc=0.5118 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  80/100 | lr=5.86e-04 | train_loss=1.4009 | eval_auc=0.5278 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep  90/100 | lr=1.52e-04 | train_loss=1.3951 | eval_auc=0.4967 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 | Ep 100/100 | lr=1.00e-06 | train_loss=1.4033 | eval_auc=0.5158 | eval_acc=0.5780 | eval_f1=0.2442
+  Fold 0 best eval AUC: 0.6010  (saved → oimhs_fold0_best.pt)
+
+=================================================================
+FOLD 1  |  train=13 volumes  |  eval=111 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 1 | Ep  10/100 | lr=5.00e-03 | train_loss=1.6984 | eval_auc=0.4576 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  20/100 | lr=4.85e-03 | train_loss=2.6255 | eval_auc=0.4839 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  30/100 | lr=4.42e-03 | train_loss=1.5434 | eval_auc=0.5239 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  40/100 | lr=3.75e-03 | train_loss=1.5085 | eval_auc=0.4952 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  50/100 | lr=2.93e-03 | train_loss=1.6556 | eval_auc=0.5595 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  60/100 | lr=2.07e-03 | train_loss=1.3646 | eval_auc=0.4636 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  70/100 | lr=1.25e-03 | train_loss=1.3203 | eval_auc=0.5009 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  80/100 | lr=5.86e-04 | train_loss=1.5057 | eval_auc=0.5057 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep  90/100 | lr=1.52e-04 | train_loss=1.4312 | eval_auc=0.5595 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 | Ep 100/100 | lr=1.00e-06 | train_loss=1.4436 | eval_auc=0.5625 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 1 best eval AUC: 0.5683  (saved → oimhs_fold1_best.pt)
+
+=================================================================
+FOLD 2  |  train=12 volumes  |  eval=112 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 2 | Ep  10/100 | lr=5.00e-03 | train_loss=2.0731 | eval_auc=0.5036 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  20/100 | lr=4.85e-03 | train_loss=1.5951 | eval_auc=0.5080 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  30/100 | lr=4.42e-03 | train_loss=1.4407 | eval_auc=0.5392 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  40/100 | lr=3.75e-03 | train_loss=1.2118 | eval_auc=0.4867 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  50/100 | lr=2.93e-03 | train_loss=1.2701 | eval_auc=0.5108 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  60/100 | lr=2.07e-03 | train_loss=1.4499 | eval_auc=0.5003 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  70/100 | lr=1.25e-03 | train_loss=1.3779 | eval_auc=0.5100 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  80/100 | lr=5.86e-04 | train_loss=1.2066 | eval_auc=0.4724 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep  90/100 | lr=1.52e-04 | train_loss=1.3410 | eval_auc=0.4895 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 | Ep 100/100 | lr=1.00e-06 | train_loss=1.3481 | eval_auc=0.4569 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 2 best eval AUC: 0.5948  (saved → oimhs_fold2_best.pt)
+
+=================================================================
+FOLD 3  |  train=12 volumes  |  eval=112 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 3 | Ep  10/100 | lr=5.00e-03 | train_loss=2.5072 | eval_auc=0.4362 | eval_acc=0.1250 | eval_f1=0.0741
+  Fold 3 | Ep  20/100 | lr=4.85e-03 | train_loss=1.6914 | eval_auc=0.4848 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  30/100 | lr=4.42e-03 | train_loss=1.1424 | eval_auc=0.5806 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  40/100 | lr=3.75e-03 | train_loss=2.0502 | eval_auc=0.5164 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  50/100 | lr=2.93e-03 | train_loss=1.5886 | eval_auc=0.5087 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  60/100 | lr=2.07e-03 | train_loss=1.2138 | eval_auc=0.4961 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  70/100 | lr=1.25e-03 | train_loss=1.3435 | eval_auc=0.4902 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  80/100 | lr=5.86e-04 | train_loss=1.3811 | eval_auc=0.4687 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep  90/100 | lr=1.52e-04 | train_loss=1.3561 | eval_auc=0.4577 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 | Ep 100/100 | lr=1.00e-06 | train_loss=1.3983 | eval_auc=0.5863 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 3 best eval AUC: 0.5863  (saved → oimhs_fold3_best.pt)
+
+=================================================================
+FOLD 4  |  train=12 volumes  |  eval=112 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 4 | Ep  10/100 | lr=5.00e-03 | train_loss=1.9913 | eval_auc=0.5090 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep  20/100 | lr=4.85e-03 | train_loss=1.5607 | eval_auc=0.4621 | eval_acc=0.2768 | eval_f1=0.1445
+  Fold 4 | Ep  30/100 | lr=4.42e-03 | train_loss=1.6552 | eval_auc=0.4864 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep  40/100 | lr=3.75e-03 | train_loss=1.2459 | eval_auc=0.5748 | eval_acc=0.1250 | eval_f1=0.0741
+  Fold 4 | Ep  50/100 | lr=2.93e-03 | train_loss=1.4049 | eval_auc=0.5745 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep  60/100 | lr=2.07e-03 | train_loss=1.0633 | eval_auc=0.5259 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep  70/100 | lr=1.25e-03 | train_loss=1.4576 | eval_auc=0.5385 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep  80/100 | lr=5.86e-04 | train_loss=1.3824 | eval_auc=0.5284 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep  90/100 | lr=1.52e-04 | train_loss=1.1728 | eval_auc=0.5405 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 | Ep 100/100 | lr=1.00e-06 | train_loss=1.1380 | eval_auc=0.5077 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 4 best eval AUC: 0.5906  (saved → oimhs_fold4_best.pt)
+
+=================================================================
+FOLD 5  |  train=12 volumes  |  eval=112 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 5 | Ep  10/100 | lr=5.00e-03 | train_loss=1.9943 | eval_auc=0.5440 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  20/100 | lr=4.85e-03 | train_loss=1.2086 | eval_auc=0.4734 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  30/100 | lr=4.42e-03 | train_loss=1.5705 | eval_auc=0.4798 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  40/100 | lr=3.75e-03 | train_loss=1.3173 | eval_auc=0.4862 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  50/100 | lr=2.93e-03 | train_loss=1.3685 | eval_auc=0.4369 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  60/100 | lr=2.07e-03 | train_loss=1.2852 | eval_auc=0.5280 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  70/100 | lr=1.25e-03 | train_loss=1.2192 | eval_auc=0.5268 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  80/100 | lr=5.86e-04 | train_loss=1.3174 | eval_auc=0.4903 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep  90/100 | lr=1.52e-04 | train_loss=1.3504 | eval_auc=0.4886 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 | Ep 100/100 | lr=1.00e-06 | train_loss=1.2142 | eval_auc=0.4553 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 5 best eval AUC: 0.5951  (saved → oimhs_fold5_best.pt)
+
+=================================================================
+FOLD 6  |  train=13 volumes  |  eval=111 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 6 | Ep  10/100 | lr=5.00e-03 | train_loss=2.7482 | eval_auc=0.4441 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  20/100 | lr=4.85e-03 | train_loss=1.3669 | eval_auc=0.5069 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  30/100 | lr=4.42e-03 | train_loss=1.8004 | eval_auc=0.5193 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  40/100 | lr=3.75e-03 | train_loss=1.4205 | eval_auc=0.5045 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  50/100 | lr=2.93e-03 | train_loss=1.4919 | eval_auc=0.5606 | eval_acc=0.2703 | eval_f1=0.1418
+  Fold 6 | Ep  60/100 | lr=2.07e-03 | train_loss=1.4592 | eval_auc=0.4679 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  70/100 | lr=1.25e-03 | train_loss=1.2711 | eval_auc=0.5076 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  80/100 | lr=5.86e-04 | train_loss=1.2938 | eval_auc=0.5647 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep  90/100 | lr=1.52e-04 | train_loss=1.3294 | eval_auc=0.5145 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 | Ep 100/100 | lr=1.00e-06 | train_loss=1.2953 | eval_auc=0.4933 | eval_acc=0.6036 | eval_f1=0.2509
+  Fold 6 best eval AUC: 0.6084  (saved → oimhs_fold6_best.pt)
+
+=================================================================
+FOLD 7  |  train=12 volumes  |  eval=112 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 7 | Ep  10/100 | lr=5.00e-03 | train_loss=2.0191 | eval_auc=0.5117 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  20/100 | lr=4.85e-03 | train_loss=1.7084 | eval_auc=0.4986 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  30/100 | lr=4.42e-03 | train_loss=1.3376 | eval_auc=0.4784 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  40/100 | lr=3.75e-03 | train_loss=1.5770 | eval_auc=0.4273 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  50/100 | lr=2.93e-03 | train_loss=1.2222 | eval_auc=0.4556 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  60/100 | lr=2.07e-03 | train_loss=1.3564 | eval_auc=0.4000 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  70/100 | lr=1.25e-03 | train_loss=1.2431 | eval_auc=0.4322 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  80/100 | lr=5.86e-04 | train_loss=1.1260 | eval_auc=0.4615 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep  90/100 | lr=1.52e-04 | train_loss=1.1557 | eval_auc=0.5191 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 | Ep 100/100 | lr=1.00e-06 | train_loss=1.2779 | eval_auc=0.4903 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 7 best eval AUC: 0.5717  (saved → oimhs_fold7_best.pt)
+
+=================================================================
+FOLD 8  |  train=11 volumes  |  eval=113 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 8 | Ep  10/100 | lr=5.00e-03 | train_loss=1.9805 | eval_auc=0.5070 | eval_acc=0.2743 | eval_f1=0.1435
+  Fold 8 | Ep  20/100 | lr=4.85e-03 | train_loss=1.5955 | eval_auc=0.4543 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  30/100 | lr=4.42e-03 | train_loss=1.3527 | eval_auc=0.4987 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  40/100 | lr=3.75e-03 | train_loss=1.9487 | eval_auc=0.4921 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  50/100 | lr=2.93e-03 | train_loss=1.3836 | eval_auc=0.5271 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  60/100 | lr=2.07e-03 | train_loss=1.2939 | eval_auc=0.5045 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  70/100 | lr=1.25e-03 | train_loss=1.2814 | eval_auc=0.5107 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  80/100 | lr=5.86e-04 | train_loss=1.3651 | eval_auc=0.4812 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep  90/100 | lr=1.52e-04 | train_loss=1.2214 | eval_auc=0.4549 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 | Ep 100/100 | lr=1.00e-06 | train_loss=1.4250 | eval_auc=0.4563 | eval_acc=0.5929 | eval_f1=0.2481
+  Fold 8 best eval AUC: 0.6022  (saved → oimhs_fold8_best.pt)
+
+=================================================================
+FOLD 9  |  train=12 volumes  |  eval=112 volumes
+=================================================================
+  Loading pre-trained weights: models/checkpoints/OCTCube.pth
+  pos_embed_spatial: (1,1024,1024) → interp 32×32→16×16 → spatial_pos_embed (1,256,1024)
+  pos_embed_temporal: (1,20,1024) → interp T=20→5 → z_pos_embed (1,5,1024)
+  Loaded   : 196 tensors + spatial_pos_embed (interpolated)
+  Skipped  : 206 (decoder / shape mismatch / absent)
+  Missing  : 102 (random init: z_pos_embed + head)
+  Unexpected: 0
+  Fold 9 | Ep  10/100 | lr=5.00e-03 | train_loss=1.9874 | eval_auc=0.4621 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  20/100 | lr=4.85e-03 | train_loss=1.6840 | eval_auc=0.4570 | eval_acc=0.2768 | eval_f1=0.1445
+  Fold 9 | Ep  30/100 | lr=4.42e-03 | train_loss=1.4559 | eval_auc=0.4742 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  40/100 | lr=3.75e-03 | train_loss=1.4803 | eval_auc=0.4394 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  50/100 | lr=2.93e-03 | train_loss=1.1986 | eval_auc=0.4458 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  60/100 | lr=2.07e-03 | train_loss=1.3469 | eval_auc=0.4548 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  70/100 | lr=1.25e-03 | train_loss=1.3717 | eval_auc=0.5317 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  80/100 | lr=5.86e-04 | train_loss=1.2585 | eval_auc=0.4205 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep  90/100 | lr=1.52e-04 | train_loss=1.1913 | eval_auc=0.4549 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 | Ep 100/100 | lr=1.00e-06 | train_loss=1.2219 | eval_auc=0.4690 | eval_acc=0.5982 | eval_f1=0.2495
+  Fold 9 best eval AUC: 0.5472  (saved → oimhs_fold9_best.pt)
+
+=================================================================
+FINAL RESULTS — OIMHS
+=================================================================
+  Fold  0: best eval AUC = 0.6010
+  Fold  1: best eval AUC = 0.5683
+  Fold  2: best eval AUC = 0.5948
+  Fold  3: best eval AUC = 0.5863
+  Fold  4: best eval AUC = 0.5906
+  Fold  5: best eval AUC = 0.5951
+  Fold  6: best eval AUC = 0.6084
+  Fold  7: best eval AUC = 0.5717
+  Fold  8: best eval AUC = 0.6022
+  Fold  9: best eval AUC = 0.5472
+
+  Mean AUC = 0.5866  ±  0.0179  (std across folds)
+
+History → results/oimhs/fold_history.csv
+Summary → results/oimhs/summary.csv
+Checkpoints → models/checkpoints/oimhs_fold*_best.pt

@@ -1,0 +1,105 @@
+Device  : cuda
+Dataset : duke14  (3 classes)
+Folds   : all 10
+
+=================================================================
+FOLD 0  |  DUKE14
+=================================================================
+  Loaded duke14_fold0_best.pt  (checkpoint AUC: 0.8183)
+  Eval set : 36 volumes
+  eval:   0%|                                            | 0/36 [00:00<?, ?it/s]  eval:   3%|█                                   | 1/36 [00:00<00:16,  2.15it/s]  eval:  14%|█████                               | 5/36 [00:00<00:02, 10.99it/s]  eval:  28%|█████████▋                         | 10/36 [00:00<00:01, 20.02it/s]  eval:  42%|██████████████▌                    | 15/36 [00:00<00:00, 27.16it/s]  eval:  56%|███████████████████▍               | 20/36 [00:00<00:00, 33.11it/s]  eval:  72%|█████████████████████████▎         | 26/36 [00:01<00:00, 38.48it/s]  eval:  89%|███████████████████████████████    | 32/36 [00:01<00:00, 42.29it/s]                                                                                  AUROC=0.8171  AUPRC=0.6864  ACC=0.3333  F1=0.1667
+    AMD       : AUROC=0.8507  AUPRC=0.6967
+    DME       : AUROC=0.6146  AUPRC=0.3917
+    Normal    : AUROC=0.9861  AUPRC=0.9707
+
+  Generating Grad-CAM++ for 5 patients (layer='encoder', colormap='jet')...
+    ✓ duke14_AMD9 → duke14_AMD9_fold0.png
+    ✓ duke14_AMD3 → duke14_AMD3_fold0.png
+    ✗ duke14_DME8 → duke14_DME8_fold0.png
+    ✗ duke14_DME5 → duke14_DME5_fold0.png
+    ✗ duke14_DME3 → duke14_DME3_fold0.png
+
+=================================================================
+FOLD 1  |  DUKE14
+=================================================================
+  Loaded duke14_fold1_best.pt  (checkpoint AUC: 0.8322)
+  Eval set : 36 volumes
+  eval:   0%|                                            | 0/36 [00:00<?, ?it/s]  eval:   3%|█                                   | 1/36 [00:00<00:04,  7.54it/s]  eval:  14%|█████                               | 5/36 [00:00<00:01, 24.26it/s]  eval:  28%|█████████▋                         | 10/36 [00:00<00:00, 34.93it/s]  eval:  44%|███████████████▌                   | 16/36 [00:00<00:00, 41.46it/s]  eval:  61%|█████████████████████▍             | 22/36 [00:00<00:00, 44.80it/s]  eval:  78%|███████████████████████████▏       | 28/36 [00:00<00:00, 46.76it/s]  eval:  94%|█████████████████████████████████  | 34/36 [00:00<00:00, 48.04it/s]                                                                                  AUROC=0.8264  AUPRC=0.6863  ACC=0.3333  F1=0.1667
+    AMD       : AUROC=0.8472  AUPRC=0.6911
+    DME       : AUROC=0.6476  AUPRC=0.4056
+    Normal    : AUROC=0.9844  AUPRC=0.9621
+
+  Generating Grad-CAM++ for 5 patients (layer='encoder', colormap='jet')...
+    ✗ duke14_AMD11 → duke14_AMD11_fold1.png
+    ✗ duke14_AMD9 → duke14_AMD9_fold1.png
+    ✓ duke14_NORMAL14 → duke14_NORMAL14_fold1.png
+    ✗ duke14_AMD7 → duke14_AMD7_fold1.png
+    ✓ duke14_NORMAL5 → duke14_NORMAL5_fold1.png
+
+=================================================================
+FOLD 2  |  DUKE14
+=================================================================
+  Loaded duke14_fold2_best.pt  (checkpoint AUC: 0.8634)
+  Eval set : 36 volumes
+  eval:   0%|                                            | 0/36 [00:00<?, ?it/s]  eval:   3%|█                                   | 1/36 [00:00<00:04,  7.24it/s]  eval:  14%|█████                               | 5/36 [00:00<00:01, 23.81it/s]  eval:  28%|█████████▋                         | 10/36 [00:00<00:00, 31.50it/s]  eval:  42%|██████████████▌                    | 15/36 [00:00<00:00, 37.52it/s]  eval:  58%|████████████████████▍              | 21/36 [00:00<00:00, 42.26it/s]  eval:  75%|██████████████████████████▎        | 27/36 [00:00<00:00, 44.97it/s]  eval:  92%|████████████████████████████████   | 33/36 [00:00<00:00, 46.83it/s]                                                                                  AUROC=0.8519  AUPRC=0.7370  ACC=0.3333  F1=0.1667
+    AMD       : AUROC=0.9201  AUPRC=0.8392
+    DME       : AUROC=0.6823  AUPRC=0.4479
+    Normal    : AUROC=0.9531  AUPRC=0.9239
+
+  Generating Grad-CAM++ for 5 patients (layer='encoder', colormap='jet')...
+    ✗ duke14_AMD3 → duke14_AMD3_fold2.png
+    ✗ duke14_AMD2 → duke14_AMD2_fold2.png
+    ✗ duke14_AMD7 → duke14_AMD7_fold2.png
+    ✓ duke14_DME2 → duke14_DME2_fold2.png
+    ✓ duke14_DME3 → duke14_DME3_fold2.png
+
+=================================================================
+FOLD 3  |  DUKE14
+=================================================================
+  Loaded duke14_fold3_best.pt  (checkpoint AUC: 0.8171)
+  Eval set : 36 volumes
+  eval:   0%|                                            | 0/36 [00:00<?, ?it/s]  eval:   3%|█                                   | 1/36 [00:00<00:04,  7.62it/s]  eval:  17%|██████                              | 6/36 [00:00<00:01, 26.68it/s]  eval:  31%|██████████▋                        | 11/36 [00:00<00:00, 33.93it/s]  eval:  44%|███████████████▌                   | 16/36 [00:00<00:00, 39.03it/s]  eval:  61%|█████████████████████▍             | 22/36 [00:00<00:00, 43.23it/s]  eval:  75%|██████████████████████████▎        | 27/36 [00:00<00:00, 45.29it/s]  eval:  92%|████████████████████████████████   | 33/36 [00:00<00:00, 47.16it/s]                                                                                  AUROC=0.8183  AUPRC=0.6644  ACC=0.3333  F1=0.1667
+    AMD       : AUROC=0.7969  AUPRC=0.5608
+    DME       : AUROC=0.6719  AUPRC=0.4533
+    Normal    : AUROC=0.9861  AUPRC=0.9792
+
+  Generating Grad-CAM++ for 5 patients (layer='encoder', colormap='jet')...
+    ✓ duke14_NORMAL11 → duke14_NORMAL11_fold3.png
+    ✗ duke14_AMD3 → duke14_AMD3_fold3.png
+    ✓ duke14_NORMAL15 → duke14_NORMAL15_fold3.png
+    ✗ duke14_DME2 → duke14_DME2_fold3.png
+    ✓ duke14_NORMAL14 → duke14_NORMAL14_fold3.png
+
+=================================================================
+FOLD 4  |  DUKE14
+=================================================================
+  Loaded duke14_fold4_best.pt  (checkpoint AUC: 0.7963)
+  Eval set : 36 volumes
+  eval:   0%|                                            | 0/36 [00:00<?, ?it/s]  eval:   3%|█                                   | 1/36 [00:00<00:04,  7.36it/s]  eval:  17%|██████                              | 6/36 [00:00<00:01, 26.65it/s]  eval:  31%|██████████▋                        | 11/36 [00:00<00:00, 35.38it/s]  eval:  44%|███████████████▌                   | 16/36 [00:00<00:00, 40.06it/s]  eval:  58%|████████████████████▍              | 21/36 [00:00<00:00, 43.18it/s]  eval:  75%|██████████████████████████▎        | 27/36 [00:00<00:00, 45.69it/s]  eval:  92%|████████████████████████████████   | 33/36 [00:00<00:00, 47.28it/s]                                                                                  AUROC=0.7963  AUPRC=0.6660  ACC=0.3333  F1=0.1667
+    AMD       : AUROC=0.8194  AUPRC=0.6688
+    DME       : AUROC=0.6215  AUPRC=0.4217
+    Normal    : AUROC=0.9479  AUPRC=0.9076
+
+  Generating Grad-CAM++ for 5 patients (layer='encoder', colormap='jet')...
+    ✓ duke14_NORMAL3 → duke14_NORMAL3_fold4.png
+    ✗ duke14_DME4 → duke14_DME4_fold4.png
+    ✓ duke14_NORMAL5 → duke14_NORMAL5_fold4.png
+    ✗ duke14_DME7 → duke14_DME7_fold4.png
+    ✗ duke14_AMD1 → duke14_AMD1_fold4.png
+
+=================================================================
+SUMMARY — DUKE14  (5 folds)
+=================================================================
+  AUROC :  mean=0.8220  std=0.0201  [0.7963 – 0.8519]
+  AUPRC :  mean=0.6880  std=0.0293  [0.6644 – 0.7370]
+  ACC   :  mean=0.3333  std=0.0000  [0.3333 – 0.3333]
+  F1    :  mean=0.1667  std=0.0000  [0.1667 – 0.1667]
+
+  Per-class breakdown (macro one-vs-rest):
+    AMD       : AUROC=0.8469±0.0465  AUPRC=0.6913±0.0993
+    DME       : AUROC=0.6476±0.0298  AUPRC=0.4240±0.0265
+    Normal    : AUROC=0.9715±0.0193  AUPRC=0.9487±0.0312
+
+  Results  → /homes/iws/pve2/cse428/results/duke14/eval_metrics.csv
+  Heatmaps → /homes/iws/pve2/cse428/results/duke14/visualizations/fold_{k}/
+DONE

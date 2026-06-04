@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Data and checkpoints (stored on /storage, not tracked)
+data
+models/checkpoints
+
+# IDE / tooling
+.claude/
+*.swp
+*.swo
+.DS_Store
